@@ -15,7 +15,7 @@ jobs:
       - uses: coursier/cache-action@v6
       - uses: coursier/setup-action@v3.1.1
         with:
-          jvm: temurin:1.17
+          jvm: temurin:17
           apps: "scala-cli"
 
       - name: Generate proposal listing
