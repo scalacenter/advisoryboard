@@ -25,7 +25,7 @@ A deprecation notice sould be added to the Scala IDE website. This should recomm
 The Scala IDE project is no longer maintained. The recommended IDE integration for Eclipse is now Metals. Follow [this guide](link-to-guide) to set it up.
 ```
 
-A guide for setting up Eclipse with Scala should be added to [Metals](https://scalameta.org/metals/docs/) or the [Getting started](https://docs.scala-lang.org/getting-started/index.html#with-an-ide) page.
+A guide for setting up Eclipse with Scala should be added to [Metals](https://scalameta.org/metals/docs/) or the [Getting started](https://docs.scala-lang.org/getting-started/) page.
 
 A `noindex` mechanism should be added to `scala-ide.org` to prevent search engines from listing it.
 
